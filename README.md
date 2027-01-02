@@ -11,6 +11,6 @@ Hub for Flaming Chicken organisation discussions, member onboarding, cross-repo 
 
 ## Where Things Live
 
-- **Public projects** (`spodeian-core`, `efficient-egui-template`, `efficient-leptos-template`): tracked and developed upstream on [`Spodeian`](https://github.com/Spodeian).
+- **Public projects** (`efficient-egui-template`, `efficient-leptos-template`): tracked and developed upstream on [`Spodeian`](https://github.com/Spodeian).
 - **Private projects** (`RainAI`, `algebra-engine`, `Risky-Business`): issues and pull requests are opened directly in each `Flaming-Chicken` repository.
 - **Cross-repo questions, onboarding help, and proposals:** open a thread in [Meta Discussions](https://github.com/Flaming-Chicken/Meta/discussions).
